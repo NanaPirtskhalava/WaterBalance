@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WaterBalance Support</title>
+  <meta name="description" content="Support and privacy information for the WaterBalance iOS app.">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #5f6b7a;
+      --line: #dbe2ea;
+      --blue: #1e6bd6;
+      --shadow: 0 18px 40px rgba(17, 24, 39, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #f8fbff 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .wrap {
+      width: min(960px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 40px 0 72px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid rgba(30, 107, 214, 0.1);
+      border-radius: 28px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(30, 107, 214, 0.08);
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    h1, h2, h3 {
+      margin: 0 0 12px;
+      line-height: 1.2;
+    }
+
+    h1 {
+      font-size: clamp(34px, 6vw, 56px);
+      font-weight: 750;
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-bottom: 18px;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .hero p {
+      max-width: 700px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    .button.primary {
+      background: var(--blue);
+      color: #ffffff;
+    }
+
+    .button.secondary {
+      background: #eef4ff;
+      color: var(--blue);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .section {
+      margin-top: 24px;
+    }
+
+    .small {
+      font-size: 14px;
+    }
+
+    .anchor {
+      scroll-margin-top: 24px;
+    }
+
+    a {
+      color: var(--blue);
+    }
+
+    footer {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 760px) {
+      .wrap {
+        width: min(100% - 24px, 960px);
+        padding-top: 24px;
+      }
+
+      .hero,
+      .card {
+        padding: 22px;
+        border-radius: 22px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">WaterBalance</span>
+      <h1>Support and Privacy</h1>
+      <p>
+        WaterBalance is a simple hydration tracker for iPhone and iPad. This page provides
+        support information, contact details, and the privacy policy for the app.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="mailto:heynanabl@gmail.com">Contact Support</a>
+        <a class="button secondary" href="#privacy-policy">Privacy Policy</a>
+      </div>
+    </section>
+
+    <section class="grid section">
+      <article class="card anchor" id="support">
+        <h2>Support</h2>
+        <p>
+          If you need help with WaterBalance, have a bug report, or want to suggest an improvement,
+          please contact support.
+        </p>
+        <p>
+          Email:
+          <a href="mailto:heynanabl@gmail.com">heynanabl@gmail.com</a>
+        </p>
+        <p class="small">
+          We try to respond as quickly as possible.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>What WaterBalance Does</h2>
+        <ul>
+          <li>Tracks daily hydration progress</li>
+          <li>Lets you log water and other drinks quickly</li>
+          <li>Shows history, averages, and goal progress</li>
+          <li>Supports reminders and a home screen widget</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="grid section">
+      <article class="card">
+        <h2>Common Help Topics</h2>
+        <ul>
+          <li>How to log drinks on the Today screen</li>
+          <li>How to change the daily hydration goal</li>
+          <li>How suggested goals are calculated</li>
+          <li>How reminders and the widget work</li>
+          <li>How to remove local drink records</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>App Information</h2>
+        <p><strong>App name:</strong> WaterBalance</p>
+        <p><strong>Platform:</strong> iPhone and iPad</p>
+        <p><strong>Data storage:</strong> Local on device</p>
+      </article>
+    </section>
+
+    <section class="card section anchor" id="privacy-policy">
+      <h2>Privacy Policy</h2>
+      <p>
+        WaterBalance is designed to keep hydration tracking simple and private.
+      </p>
+
+      <h3>Information We Collect</h3>
+      <p>
+        WaterBalance stores the hydration information you enter in the app, such as drink amounts,
+        drink types, progress history, and goal settings.
+      </p>
+
+      <h3>How Data Is Used</h3>
+      <p>
+        Your data is used only to provide app features such as daily progress, history,
+        reminders, and the widget.
+      </p>
+
+      <h3>Data Sharing</h3>
+      <p>
+        WaterBalance does not sell your personal data and does not share hydration data with third parties.
+      </p>
+
+      <h3>Data Storage</h3>
+      <p>
+        Hydration data is stored locally on your device. If you remove the app, local app data may also be removed.
+      </p>
+
+      <h3>Notifications</h3>
+      <p>
+        If you allow notifications, WaterBalance may send local reminders to help you remember to drink water.
+      </p>
+
+      <h3>Contact</h3>
+      <p>
+        If you have privacy questions, contact:
+        <a href="mailto:heynanabl@gmail.com">heynanabl@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>
+        You can use this page as your App Store Support URL, and use the same page with the
+        <code>#privacy-policy</code> anchor as your Privacy Policy URL.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
